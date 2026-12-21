@@ -49,8 +49,9 @@ export const site = {
   hero: {
     badge: "David Ecom · Mentoría 1:1",
     lead: "Que el miedo a invertir no te deje sin empezar.",
-    titleTop: "Aprende a vender",
-    titleAccent: "con un plan.",
+    titleTop: "Aprende a vender por WhatsApp con Meta Ads,",
+    titleAccent: "de la primera consulta al despacho.",
+    subhead: "Mentoría 1:1 para empezar o mejorar tu negocio. $200.000 COP al mes · cupos limitados.",
     text: "Soy David Hernández. Te enseño a crear anuncios en Meta Ads, atender a tus clientes por WhatsApp y organizar tu propia logística.",
     // Cifras confirmadas por David (oct. 2026). Redacción exacta:
     // "Más de 1.000 millones vendidos en un año" y "Más de 10.000 pedidos".
@@ -58,12 +59,14 @@ export const site = {
       { value: 1000, prefix: "+", unit: "millones", label: "vendidos en un año", sr: "Más de 1.000 millones vendidos en un año" },
       { value: 10000, prefix: "+", unit: "", label: "pedidos", sr: "Más de 10.000 pedidos" },
     ],
+    statsNote: "Cifras de mi propia operación de ecommerce (ventas en COP, no ganancia). No son una promesa de resultados para tu negocio.",
     offer: ["8 sesiones 1:1 de 1 hora al mes", "Clases en vivo"],
     price: "$200.000",
     priceUnit: "COP / mes",
     priceNote: "La mensualidad cubre la mentoría. Anuncios y operación se presupuestan aparte.",
-    primary: "Consultar la mentoría",
-    secondary: "Conocer la gestión de campañas",
+    cupos: "Cupos limitados cada mes: es 1:1 y son 8 sesiones por alumno.",
+    primary: "Hablar con David por WhatsApp",
+    secondary: "Ver la mentoría y el precio",
   },
 
   // ---- 2. Experiencia -----------------------------------------------------
@@ -77,12 +80,15 @@ export const site = {
     ],
     promise:
       "Quiero que entiendas las oportunidades, los costos y las dificultades del proceso. En cada sesión revisamos tus dudas y el porqué de cada decisión.",
+    edge:
+      "Te enseño a distinguir un pedido que entró de una venta que sí deja plata: a leer una campaña cuando llegan pedidos pero algunos no se entregan.",
     stats: [
       { value: 1000, prefix: "+", unit: "millones", label: "vendidos en un año", sr: "Más de 1.000 millones vendidos en un año" },
       { value: 10000, prefix: "+", unit: "", label: "pedidos", sr: "Más de 10.000 pedidos" },
       { value: 2, prefix: "", unit: "años", label: "operando ecommerce", sr: "2 años operando ecommerce" },
       { value: 8, prefix: "", unit: "sesiones", label: "1:1 al mes en la mentoría", sr: "8 sesiones 1:1 al mes en la mentoría" },
     ],
+    statsNote: "Ventas en COP de mi propia operación (facturación, no ganancia). No son una promesa de resultados para tu negocio.",
     strip: ["Productos", "Publicidad", "Ventas por WhatsApp", "Logística"],
   },
 
@@ -145,8 +151,17 @@ export const site = {
         "Orientación para tu propia logística",
         "Metas y revisión de avances",
       ],
+      firstMonth: {
+        title: "Al terminar el primer mes tienes",
+        items: [
+          "Una hoja de costos y margen de tu producto",
+          "Un plan de pruebas para tus anuncios",
+          "Un guion para atender y vender por WhatsApp",
+          "Un flujo para confirmar y despachar pedidos",
+        ],
+      },
       terms: [
-        { k: "Asistencia", v: "Si no puedes asistir a una sesión acordada, pierdes esa clase. No se repone." },
+        { k: "Asistencia", v: "Si no puedes asistir a una sesión acordada, la reprogramamos cuando avises con antelación y la agenda lo permita." },
         { k: "Modalidad", v: "Mensual. Continúas el tiempo que quieras, renovando cada mes." },
         { k: "Tu parte", v: "Tú ejecutas las tareas; trabajamos sobre tus avances en las sesiones." },
       ],
@@ -202,7 +217,7 @@ export const site = {
     items: [
       { q: "¿Cuánto cuesta la mentoría y qué incluye?", a: "$200.000 COP mensuales. Incluye ocho sesiones individuales en vivo de una hora cada una y documentos de apoyo." },
       { q: "¿Las sesiones son grupales?", a: "No. Son sesiones uno a uno con David, enfocadas en tu proyecto. Los días y horarios se acuerdan según la disponibilidad de ambas partes." },
-      { q: "¿Qué pasa si no puedo asistir a una sesión?", a: "Si no puedes asistir a una sesión acordada, pierdes esa clase y no se repone. Por eso es importante elegir horarios en los que puedas participar." },
+      { q: "¿Qué pasa si no puedo asistir a una sesión?", a: "Si avisas con antelación, reprogramamos esa sesión cuando la agenda lo permita. Aun así, conviene acordar horarios en los que puedas participar para no perder el ritmo." },
       { q: "¿Cuánto dura el proceso?", a: "El acompañamiento es mensual y puedes continuar el tiempo que quieras. El avance depende de tu punto de partida, del tiempo que dediques y de lo que ejecutes." },
       { q: "¿Puedo empezar sin experiencia en anuncios o tecnología?", a: "Sí. Trabajamos las herramientas según tu nivel, con tareas que puedas llevar a la práctica. Si ya tienes un negocio, revisamos lo que tienes para definir prioridades." },
       { q: "¿Necesito dinero adicional?", a: "Sí. La mensualidad corresponde a la mentoría. Necesitas presupuesto para probar anuncios y cubrir los costos de puesta en marcha y operación de tu negocio." },

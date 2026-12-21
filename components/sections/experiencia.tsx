@@ -32,6 +32,7 @@ export function Experiencia() {
             <Subir grupo className="grid gap-5 text-[1.0625rem] leading-relaxed text-muted">
               {about.paragraphs.map((p) => <p key={p}>{p}</p>)}
               <p className="border-l-2 border-primary pl-5 text-lg leading-snug text-foreground">{about.promise}</p>
+              <p className="border-l-2 border-mint/60 pl-5 text-lg leading-snug text-foreground">{about.edge}</p>
             </Subir>
 
             <Subir grupo className="order-first grid grid-cols-2 gap-px overflow-hidden lg:order-none rounded-[1.5rem] border border-border bg-border">
@@ -45,6 +46,7 @@ export function Experiencia() {
                 </p>
               ))}
             </Subir>
+            <p className="text-xs leading-relaxed text-faint">{about.statsNote}</p>
           </div>
         </div>
       </div>

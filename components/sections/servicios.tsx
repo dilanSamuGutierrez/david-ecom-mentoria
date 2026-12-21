@@ -1,4 +1,4 @@
-import { Check } from "lucide-react";
+import { ArrowRight, Check } from "lucide-react";
 import { site } from "@/lib/site";
 import { Lineas, Subir } from "@/components/ui/motion";
 import { WhatsAppLink } from "@/components/ui/whatsapp-link";
@@ -31,11 +31,22 @@ export function Servicios() {
                 <strong className="text-[clamp(3rem,7vw,5.25rem)] font-semibold leading-none tracking-[-0.05em] text-white">{m.price}</strong>
                 <span className="text-muted">{m.unit}</span>
               </div>
+              <p className="mt-3 inline-flex w-fit items-center gap-2 rounded-full bg-primary/10 px-3.5 py-1.5 text-[13px] font-medium text-mint">{site.hero.cupos}</p>
               <ul className="mt-8 grid gap-x-6 gap-y-3 sm:grid-cols-2">
                 {m.includes.map((i) => (
                   <li key={i} className="flex gap-2.5 text-[0.95rem] leading-snug"><Check size={17} className="mt-0.5 shrink-0 text-primary-soft" aria-hidden />{i}</li>
                 ))}
               </ul>
+              {m.firstMonth && (
+                <div className="mt-8 rounded-2xl border border-primary/20 bg-primary/5 p-5">
+                  <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-mint">{m.firstMonth.title}</p>
+                  <ul className="mt-3 grid gap-2.5 sm:grid-cols-2">
+                    {m.firstMonth.items.map((it) => (
+                      <li key={it} className="flex gap-2 text-[0.95rem] leading-snug"><ArrowRight size={16} className="mt-0.5 shrink-0 text-primary-soft" aria-hidden />{it}</li>
+                    ))}
+                  </ul>
+                </div>
+              )}
               <WhatsAppLink message={contact.mentoriaMessage} className="mt-9 w-full sm:w-auto">{m.cta}</WhatsAppLink>
             </div>
             <dl className="grid gap-4 px-[clamp(1rem,3vw,2.25rem)] pb-5 pt-6 sm:grid-cols-3">

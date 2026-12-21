@@ -75,17 +75,18 @@ export function Hero() {
               {hero.badge}
             </span>
           </span>
-          <h1 className="max-w-5xl font-bold tracking-[-0.045em] text-white">
-            <span className="h-linea block overflow-hidden pb-1 text-[clamp(1rem,2.2vw,1.5rem)] font-medium tracking-[-0.01em] text-white/60">
+          <h1 className="max-w-4xl font-bold tracking-[-0.04em] text-white">
+            <span className="h-linea block overflow-hidden pb-1 text-[clamp(1rem,2.2vw,1.4rem)] font-medium tracking-[-0.01em] text-white/60">
               <span className="block">{hero.lead}</span>
             </span>
-            <span className="h-linea block overflow-hidden text-[clamp(2.6rem,8vw,6.5rem)] leading-[0.95]">
+            <span className="h-linea block overflow-hidden text-[clamp(1.9rem,5.2vw,4.25rem)] leading-[1.02]">
               <span className="block">{hero.titleTop}</span>
             </span>
-            <span className="h-linea block overflow-hidden pb-[0.08em] text-[clamp(2.6rem,8vw,6.5rem)] leading-[0.95]">
+            <span className="h-linea block overflow-hidden pb-[0.08em] text-[clamp(1.9rem,5.2vw,4.25rem)] leading-[1.02]">
               <span className="block bg-gradient-to-r from-[#6EE7B7] via-[#12B981] to-[#34D399] bg-clip-text text-transparent">{hero.titleAccent}</span>
             </span>
           </h1>
+          <p className="h-sub mt-5 max-w-xl text-pretty text-[clamp(0.95rem,1.4vw,1.1rem)] leading-relaxed text-white/70">{hero.subhead}</p>
         </div>
 
         {/* Escenario central */}
@@ -147,14 +148,29 @@ export function Hero() {
               {hero.offer.map((o, i) => <span key={o}>{i > 0 && <span className="mr-3 text-primary">·</span>}{o}</span>)}
             </p>
             <p className="text-[13px] leading-snug text-white/55">{hero.priceNote}</p>
+            <p className="text-[13px] leading-snug text-mint/80">{hero.cupos}</p>
           </div>
           <div className="grid gap-2 sm:flex sm:items-center sm:gap-4 md:grid md:justify-items-end md:gap-2">
-            <a href="#servicios" className="group inline-flex items-center justify-center gap-2 rounded-full bg-primary px-6 py-3.5 text-sm font-semibold text-primary-foreground transition hover:bg-primary-soft">
+            <a href={whatsappHref(site.contact.mentoriaMessage)} target="_blank" rel="noopener noreferrer" className="group inline-flex items-center justify-center gap-2 rounded-full bg-primary px-6 py-3.5 text-sm font-semibold text-primary-foreground transition hover:bg-primary-soft">
               {hero.primary}
               <ArrowUpRight size={17} strokeWidth={2.5} className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden />
             </a>
-            <a href="#gestion" className="link-underline justify-self-center text-sm text-white/70 hover:text-white">{hero.secondary}</a>
+            <a href="#servicios" className="link-underline justify-self-center text-sm text-white/70 hover:text-white">{hero.secondary}</a>
           </div>
+        </div>
+
+        {/* Precio + CTA en móvil (la barra de oferta es md+) */}
+        <div className="mb-4 rounded-2xl border border-white/10 bg-[#0a1411]/90 p-4 md:hidden">
+          <div className="flex items-baseline gap-2">
+            <strong className="text-3xl font-semibold tracking-[-0.04em] text-white">{hero.price}</strong>
+            <span className="text-sm text-white/60">{hero.priceUnit}</span>
+          </div>
+          <p className="mt-1 text-[13px] leading-snug text-mint/80">{hero.cupos}</p>
+          <a href={whatsappHref(site.contact.mentoriaMessage)} target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-full bg-primary px-6 py-3.5 text-sm font-semibold text-primary-foreground">
+            {hero.primary}
+            <ArrowUpRight size={17} strokeWidth={2.5} aria-hidden />
+          </a>
+          <a href="#servicios" className="mt-3 block text-center text-sm text-white/70 underline underline-offset-4">{hero.secondary}</a>
         </div>
 
         {/* Cifras en móvil y tablet */}
@@ -163,6 +179,7 @@ export function Hero() {
             <Cifra key={s.sr} {...s} chica className="rounded-2xl border border-white/10 bg-[#0a1411]/90 p-4" />
           ))}
         </div>
+        <p className="mt-3 text-center text-[12px] leading-relaxed text-white/45">{hero.statsNote}</p>
       </div>
     </section>
   );
